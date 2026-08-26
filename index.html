@@ -1,2 +1,130 @@
-<script src="tesauro.js"></script>
-<script src="script.js"></script>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Chatbot de Literatura orientado pelo Tesauro Beabah! do THESA/UFRGS."
+  >
+
+  <title>Chatbot Literatura — Tesauro Beabah!</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="wrap">
+    <h1>Chatbot — Literatura (Tesauro Beabah!)</h1>
+
+    <p class="sub">
+      Agente de regras que responde perguntas sobre gêneros e categorias
+      literárias priorizando os termos do
+      <strong>Tesauro de Literatura – Beabah!</strong>
+      (THESA/UFRGS, licença CC-BY 4.0).
+
+      <a
+        href="https://www.ufrgs.br/tesauros/index.php/thesa/terms/253"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Ver tesauro completo
+      </a>.
+    </p>
+
+    <section
+      id="chat"
+      aria-live="polite"
+      aria-label="Conversa com o chatbot"
+    ></section>
+
+    <form id="f">
+      <label class="sr-only" for="q">Digite sua pergunta</label>
+
+      <input
+        type="text"
+        id="q"
+        placeholder="Digite sua pergunta..."
+        autocomplete="off"
+      >
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <div class="examples">
+      <span class="examples-label">Exemplos:</span>
+
+      <button
+        class="example"
+        type="button"
+        data-question="O que é romance suspense?"
+      >
+        Romance suspense
+      </button>
+
+      <button
+        class="example"
+        type="button"
+        data-question="O que é literatura marginal?"
+      >
+        Literatura marginal
+      </button>
+
+      <button
+        class="example"
+        type="button"
+        data-question="Qual é o termo geral de poesia?"
+      >
+        TG de poesia
+      </button>
+
+      <button
+        class="example"
+        type="button"
+        data-question="Quais são os termos específicos de romance?"
+      >
+        TE de romance
+      </button>
+
+      <button
+        class="example"
+        type="button"
+        data-question="Qual é o termo relacionado de literatura negra?"
+      >
+        TR de literatura negra
+      </button>
+
+      <button
+        class="example"
+        type="button"
+        data-question="O que é literatura periférica?"
+      >
+        Literatura periférica
+      </button>
+
+      <button
+        class="example"
+        type="button"
+        data-question="O que é haikai?"
+      >
+        Haikai
+      </button>
+
+      <button
+        class="example"
+        type="button"
+        data-question="O que é tragédia?"
+      >
+        Tragédia
+      </button>
+    </div>
+
+    <p class="count" id="count"></p>
+  </main>
+
+  <!-- A ordem é importante: a base deve ser carregada antes da lógica. -->
+  <script src="tesauro.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
